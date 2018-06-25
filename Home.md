@@ -22,7 +22,7 @@ It is also advisable to have SMEM available in the PATH.
 How to use it
 Usage:
 
-smem	\[\[-u\] \[\<user-list\>\]\] [-p <partition-name>] [-w <host-list>] [[-g] [<resources-list>]]
+`smem	[[-u] [<user-list>]] [-p <partition-name>] [-w <host-list>] [[-g] [<resources-list>]]`
 
 -u [<user-list>] Shows the resources in use by all the jobs currently running. If the user list is present, shows only the running jobs that belong to the users list. The resource list has to be comma separated list.
 

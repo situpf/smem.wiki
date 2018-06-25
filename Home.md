@@ -1,9 +1,9 @@
 Introduction
 SMEM is a tool originally based in the tool QMEM that was writed to work with SunGrid Engine. SMEM has been an adaption of the QMEM to Slurm.
 
-SMEM show us the current state of the resources available in a Slurm cluster with the possibility to choose if we want to view the jobs that are allocating the resources.
+SMEM report us the current state of the resources available in a Slurm cluster with the possibility to choose if we want to view the jobs that are allocating the resources.
 
-SMEM show us the current state of the resources available in a Slurm cluster with the possibility to choose which jobs we want to list (we can indicate to the tool that we want to see only the jobs that belong to some user, partition or computers).
+SMEM monitors the current state of the resources available in a Slurm cluster with the possibility to choose which jobs we want to list (we can indicate to the tool that we want to see only the jobs that belong to some user, partition or computers).
 
 Requisites
 To be able to run SMEM in our cluster, this tool needs to be executed in a computer that belongs to the Slurm cluster. The tool needs to have access to the slurm commands sacctmgr, scontrol, sstat, sinfo and sacct.
